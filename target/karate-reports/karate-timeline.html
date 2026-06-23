@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"examples\/auth\/auth[1:7]","start":1782196862398,"end":1782196863892,"title":"examples\/auth\/auth[1:7] 13:41:02.398-13:41:03.892 Đăng nhập thành công"},{"id":2,"group":1,"content":"examples\/auth\/auth[2:14]","start":1782196863903,"end":1782196864269,"title":"examples\/auth\/auth[2:14] 13:41:03.903-13:41:04.269 Đăng nhập thất bại - thiếu password"},{"id":3,"group":1,"content":"examples\/auth\/auth[3:21]","start":1782196864274,"end":1782196864687,"title":"examples\/auth\/auth[3:21] 13:41:04.274-13:41:04.687 Đăng ký thành công"},{"id":4,"group":1,"content":"examples\/auth\/auth[4:29]","start":1782196864692,"end":1782196865216,"title":"examples\/auth\/auth[4:29] 13:41:04.692-13:41:05.216 Đăng ký thất bại - thiếu password"},{"id":5,"group":1,"content":"examples\/resources\/resources[1:7]","start":1782196865685,"end":1782196866426,"title":"examples\/resources\/resources[1:7] 13:41:05.685-13:41:06.426 Lấy danh sách resource"},{"id":6,"group":1,"content":"examples\/resources\/resources[2:13]","start":1782196866431,"end":1782196867177,"title":"examples\/resources\/resources[2:13] 13:41:06.431-13:41:07.177 Lấy chi tiết resource theo id"},{"id":7,"group":1,"content":"examples\/resources\/resources[3:20]","start":1782196867181,"end":1782196867792,"title":"examples\/resources\/resources[3:20] 13:41:07.181-13:41:07.792 Resource không tồn tại"},{"id":8,"group":1,"content":"examples\/users\/login[1:9]","start":1782196867864,"end":1782196868275,"title":"examples\/users\/login[1:9] 13:41:07.864-13:41:08.275 Đăng nhập thành công"},{"id":9,"group":1,"content":"examples\/users\/login[2:16]","start":1782196868280,"end":1782196868923,"title":"examples\/users\/login[2:16] 13:41:08.280-13:41:08.923 Đăng nhập thất bại - thiếu password"},{"id":10,"group":1,"content":"examples\/users\/users[1:8]","start":1782196869005,"end":1782196869638,"title":"examples\/users\/users[1:8] 13:41:09.005-13:41:09.638 Lấy danh sách người dùng trang 1"},{"id":11,"group":1,"content":"examples\/users\/users[2:15]","start":1782196869642,"end":1782196870010,"title":"examples\/users\/users[2:15] 13:41:09.642-13:41:10.010 Xem chi tiết người dùng theo id"},{"id":12,"group":1,"content":"examples\/users\/users[3:21]","start":1782196870014,"end":1782196870363,"title":"examples\/users\/users[3:21] 13:41:10.014-13:41:10.363 Tạo người dùng mới"},{"id":13,"group":1,"content":"examples\/users\/users[4:28]","start":1782196870367,"end":1782196870721,"title":"examples\/users\/users[4:28] 13:41:10.367-13:41:10.721 Cập nhật người dùng"},{"id":14,"group":1,"content":"examples\/users\/users[5:35]","start":1782196870725,"end":1782196871082,"title":"examples\/users\/users[5:35] 13:41:10.725-13:41:11.082 Xóa người dùng"},{"id":15,"group":1,"content":"examples\/validation\/validation[1.1:14]","start":1782196871165,"end":1782196871611,"title":"examples\/validation\/validation[1.1:14] 13:41:11.165-13:41:11.611 Kiểm tra lấy người dùng với nhiều id khác nhau"},{"id":16,"group":1,"content":"examples\/validation\/validation[1.2:15]","start":1782196871615,"end":1782196871866,"title":"examples\/validation\/validation[1.2:15] 13:41:11.615-13:41:11.866 Kiểm tra lấy người dùng với nhiều id khác nhau"},{"id":17,"group":1,"content":"examples\/validation\/validation[1.3:16]","start":1782196871870,"end":1782196872433,"title":"examples\/validation\/validation[1.3:16] 13:41:11.870-13:41:12.433 Kiểm tra lấy người dùng với nhiều id khác nhau"},{"id":18,"group":1,"content":"examples\/validation\/validation[1.4:17]","start":1782196872437,"end":1782196873316,"title":"examples\/validation\/validation[1.4:17] 13:41:12.437-13:41:13.316 Kiểm tra lấy người dùng với nhiều id khác nhau"},{"id":19,"group":1,"content":"examples\/validation\/validation[2:19]","start":1782196873320,"end":1782196873976,"title":"examples\/validation\/validation[2:19] 13:41:13.320-13:41:13.976 Kiểm tra schema response danh sách users"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>
