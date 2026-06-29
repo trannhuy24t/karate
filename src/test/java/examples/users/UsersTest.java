@@ -1,12 +1,25 @@
 package examples.users;
 
 import com.intuit.karate.junit5.Karate;
+import com.intuit.karate.core.MockServer;
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
 
-class UsersTest {
+public class UsersTest {
 
-    @Karate.Test
-    Karate testLogin() {
-        return Karate.run("login").relativeTo(getClass());
+    static MockServer server;
+
+    @BeforeAll
+    static void startMockServer() {
+        server = MockServer
+            .feature("classpath:examples/users/mock_users.feature")
+            .http(8080)
+            .build();
+    }
+
+    @AfterAll
+    static void stopMockServer() {
+        server.stop();
     }
 
     @Karate.Test

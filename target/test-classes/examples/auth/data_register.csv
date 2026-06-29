@@ -1,0 +1,4 @@
+endpoint,email,password,expectedStatus,expectedError
+register,eve.holt@reqres.in,pistol,200,
+register,eve.holt@reqres.in,,400,Missing password
+register,,pistol,400,Missing email

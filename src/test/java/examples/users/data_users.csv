@@ -1,0 +1,7 @@
+endpoint,method,requestBody,expectedStatus
+users,get,,200
+users/2,get,,200
+users/23,get,,404
+users,post,"{""name"":""morpheus"",""job"":""leader""}",201
+users/2,put,"{""name"":""morpheus"",""job"":""zion resident""}",200
+users/2,delete,,204

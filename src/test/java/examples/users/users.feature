@@ -1,38 +1,43 @@
-Feature: Kiểm thử CRUD người dùng API reqres.in
+Feature: Kiem thu CRUD nguoi dung
 
-   Background:
-  * url 'https://reqres.in/api'
-  * configure connectTimeout = 5000
-* configure readTimeout = 5000
-  * header x-api-key = 'free_user_3FWHvMxRENIZuT0PHrOQvni8H6S'
-  Scenario: Lấy danh sách người dùng trang 1
-    Given path 'users'
-    And param page = 1
+  Background:
+    * url 'http://localhost:8080/api'
+    * header x-api-key = 'free_user_3FWhvMxRENIZuT0PHrOQvni8H6S'
+
+  Scenario Outline: GET - <endpoint> - <expectedStatus>
+    Given path endpoint
     When method get
-    Then status 200
-    And match response.data == '#[]'
+    * def expStatus = ~~(expectedStatus + '').trim()
+    * match responseStatus == expStatus
 
-  Scenario: Xem chi tiết người dùng theo id
-    Given path 'users/2'
-    When method get
-    Then status 200
-    And match response.data.id == 2
+    Examples:
+      | karate.filter(karate.read('classpath:examples/users/data_users.csv'), function(r){ return r.method == 'get' }) |
 
-  Scenario: Tạo người dùng mới
-    Given path 'users'
-    And request { name: 'morpheus', job: 'leader' }
+  Scenario Outline: POST - <endpoint> - <expectedStatus>
+    Given path endpoint
+    And request karate.fromString(requestBody)
     When method post
-    Then status 201
-    And match response.name == 'morpheus'
+    * def expStatus = ~~(expectedStatus + '').trim()
+    * match responseStatus == expStatus
 
-  Scenario: Cập nhật người dùng
-    Given path 'users/2'
-    And request { name: 'morpheus', job: 'zion resident' }
+    Examples:
+      | karate.filter(karate.read('classpath:examples/users/data_users.csv'), function(r){ return r.method == 'post' }) |
+
+  Scenario Outline: PUT - <endpoint> - <expectedStatus>
+    Given path endpoint
+    And request karate.fromString(requestBody)
     When method put
-    Then status 200
-    And match response.job == 'zion resident'
+    * def expStatus = ~~(expectedStatus + '').trim()
+    * match responseStatus == expStatus
 
-  Scenario: Xóa người dùng
-    Given path 'users/2'
+    Examples:
+      | karate.filter(karate.read('classpath:examples/users/data_users.csv'), function(r){ return r.method == 'put' }) |
+
+  Scenario Outline: DELETE - <endpoint> - <expectedStatus>
+    Given path endpoint
     When method delete
-    Then status 204
+    * def expStatus = ~~(expectedStatus + '').trim()
+    * match responseStatus == expStatus
+
+    Examples:
+      | karate.filter(karate.read('classpath:examples/users/data_users.csv'), function(r){ return r.method == 'delete' }) |

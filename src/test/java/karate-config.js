@@ -14,5 +14,7 @@ function fn() {
   } else if (env == 'e2e') {
     // customize
   }
+  karate.configure('ssl', true);
+// Hoặc: karate.configure('ssl', { trustAll: true });
   return config;
 }

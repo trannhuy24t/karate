@@ -38,8 +38,8 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
       <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
     </a>
     <div class="nav-count">
-      <div id="nav-pass" class="bg-success">2</div>
-      <div id="nav-fail" class="bg-danger">0</div>
+      <div id="nav-pass" class="bg-success">0</div>
+      <div id="nav-fail" class="bg-danger">2</div>
     </div>
   </div>
   <div id="nav-env">
@@ -49,15 +49,15 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
     <div>Scenarios</div>
   </div>
   <div id="nav-date">
-    <div>2026-06-23 01:41:08 CH</div>
+    <div>2026-06-30 12:56:43 SA</div>
   </div>
 </div>
 
         <div class="nav-container">
-          <div class="nav-item passed">
+          <div class="nav-item failed">
             <a href="#[1:9]"><span>[1:9]</span> <span>Đăng nhập thành công</span></a>
           </div>
-          <div class="nav-item passed">
+          <div class="nav-item failed">
             <a href="#[2:16]"><span>[2:16]</span> <span>Đăng nhập thất bại - thiếu password</span></a>
           </div>
         </div>
@@ -83,8 +83,8 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
                 <span></span>
               </div>
             </div>
-            <div class="scenario-time passed">
-              <span>ms:</span>&nbsp;<span>411</span>
+            <div class="scenario-time failed">
+              <span>ms:</span>&nbsp;<span>638</span>
             </div>
           </div>
           <div class="step-row">
@@ -116,7 +116,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-  <div class="preformatted" data-parent="0.4">13:41:07.865 karate.env system property was: null 
+  <div class="preformatted" data-parent="0.4">00:56:42.027 karate.env system property was: null 
 </div>   
 
   
@@ -276,7 +276,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>When</span>&nbsp;<span>method post</span>
       </div>
     </div>
-    <div class="time-cell passed">409</div>
+    <div class="time-cell passed">636</div>
   </div>
 
    
@@ -285,7 +285,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-  <div class="preformatted" data-parent="0.12">13:41:07.868 request:
+  <div class="preformatted" data-parent="0.12">00:56:42.031 request:
 1 &gt; POST https://reqres.in/api/login
 1 &gt; x-api-key: free_user_3FWHvMxRENIZuT0PHrOQvni8H6S
 1 &gt; Content-Type: application/json; charset=UTF-8
@@ -296,22 +296,22 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 1 &gt; Accept-Encoding: gzip,deflate
 {&quot;email&quot;:&quot;eve.holt@reqres.in&quot;,&quot;password&quot;:&quot;cityslicka&quot;}
 
-13:41:08.275 response time in milliseconds: 407
-1 &lt; 200
-1 &lt; Date: Tue, 23 Jun 2026 06:41:08 GMT
+00:56:42.664 response time in milliseconds: 632
+1 &lt; 429
+1 &lt; Date: Mon, 29 Jun 2026 17:56:42 GMT
 1 &lt; Content-Type: application/json; charset=utf-8
-1 &lt; Transfer-Encoding: chunked
+1 &lt; Content-Length: 1388
 1 &lt; Connection: keep-alive
 1 &lt; Access-Control-Allow-Origin: *
 1 &lt; Cache-Control: no-store
 1 &lt; Cross-Origin-Opener-Policy: same-origin
 1 &lt; Cross-Origin-Resource-Policy: same-origin
-1 &lt; Etag: W/&quot;1b4-fblPbkzMYy4FixLbaEkKZLj9MUI&quot;
+1 &lt; Etag: W/&quot;56c-TNqBuGfAE2TizJJI2rSdP5Id5zM&quot;
 1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
 1 &lt; Origin-Agent-Cluster: ?1
 1 &lt; Referrer-Policy: strict-origin-when-cross-origin
-1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=nZdj3YBTpjZdOFr3frxR0L8vqJzF7A5fi%2BhlGtfkUJU%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1782196868&quot;}],&quot;max_age&quot;:3600}
-1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=nZdj3YBTpjZdOFr3frxR0L8vqJzF7A5fi%2BhlGtfkUJU%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1782196868&quot;
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=01oS4CWCTD26xTEH100aAYHmBlzVZRKkDSbHk1BlBZI%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1782755802&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=01oS4CWCTD26xTEH100aAYHmBlzVZRKkDSbHk1BlBZI%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1782755802&quot;
 1 &lt; Server: cloudflare
 1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
 1 &lt; Via: 1.1 heroku-router
@@ -322,22 +322,23 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 1 &lt; X-Permitted-Cross-Domain-Policies: none
 1 &lt; X-Powered-By: ReqRes.in - Deploy backends in 30 seconds
 1 &lt; X-Ratelimit-Limit: 250
-1 &lt; X-Ratelimit-Remaining: 157
-1 &lt; X-Ratelimit-Reset: 1782259200
+1 &lt; X-Ratelimit-Remaining: 0
+1 &lt; X-Ratelimit-Reset: 1782777600
 1 &lt; X-Reqres-Docs: https://reqres.in
 1 &lt; X-Reqres-Message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
 1 &lt; X-Reqres-Templates: https://app.reqres.in/templates
-1 &lt; X-Reqres-Tip: Create your own backend with persistent data - app.reqres.in/dashboard
+1 &lt; X-Reqres-Tip: Build with your own data, not fixtures - app.reqres.in/dashboard
 1 &lt; X-Reqres-Trial: true
-1 &lt; X-Reqres-Trial-Days-Remaining: 14
+1 &lt; X-Reqres-Trial-Days-Remaining: 8
 1 &lt; X-Reqres-Trial-Expires: 2026-07-07T03:08:54.721Z
 1 &lt; X-Reqres-Upgrade: https://app.reqres.in/upgrade
-1 &lt; X-Request-Id: 218f89c1-a6d6-cdb6-2404-db3a0fe125d7
+1 &lt; X-Request-Id: f869f876-2afb-0964-2b46-64f0ad9b3726
 1 &lt; X-Robots-Tag: noindex, nofollow
+1 &lt; X-Upgrade-Url: https://app.reqres.in/upgrade?source=rate_limit&amp;highlight=lite
 1 &lt; X-Xss-Protection: 0
 1 &lt; cf-cache-status: DYNAMIC
-1 &lt; CF-RAY: a101815a3a020717-HKG
-{&quot;token&quot;:&quot;QpwL5tke4Pnpja7X4&quot;,&quot;_meta&quot;:{&quot;powered_by&quot;:&quot;ReqRes&quot;,&quot;docs_url&quot;:&quot;https://app.reqres.in/documentation&quot;,&quot;upgrade_url&quot;:&quot;https://app.reqres.in/upgrade&quot;,&quot;example_url&quot;:&quot;https://app.reqres.in/examples/notes-app&quot;,&quot;variant&quot;:&quot;v1_b&quot;,&quot;message&quot;:&quot;This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.&quot;,&quot;cta&quot;:{&quot;label&quot;:&quot;Get started&quot;,&quot;url&quot;:&quot;https://app.reqres.in/upgrade&quot;},&quot;context&quot;:&quot;legacy_success&quot;}}
+1 &lt; CF-RAY: a136cf34f9291fa4-HKG
+{&quot;error&quot;:&quot;rate_limit_exceeded&quot;,&quot;message&quot;:&quot;You&#39;ve hit the free-tier limit of 250 requests/day.&quot;,&quot;upgrade&quot;:{&quot;message&quot;:&quot;Lite ($5/mo): 10,000 requests/day with commercial use license. Building a backend? See Dev ($12/mo).&quot;,&quot;url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;endpoint=legacy_api&amp;highlight=lite&quot;,&quot;pricing_url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;highlight=lite&quot;},&quot;current_usage&quot;:{&quot;requests_today&quot;:250,&quot;daily_limit&quot;:250,&quot;resets_at&quot;:&quot;2026-06-30T00:00:00.000Z&quot;},&quot;limit&quot;:250,&quot;remaining&quot;:0,&quot;reset_at&quot;:1782777600,&quot;resets_in&quot;:&quot;6h 3m&quot;,&quot;reset_explanation&quot;:&quot;Limits reset daily at midnight UTC&quot;,&quot;upgrade_url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;endpoint=legacy_api&quot;,&quot;recommended_plan&quot;:&quot;dev&quot;,&quot;why_this_happened&quot;:&quot;Free tier includes 250 requests/day. Upgrade for higher limits, persistent collections, auth, and logs.&quot;,&quot;tier&quot;:&quot;free&quot;,&quot;pack_option&quot;:{&quot;label&quot;:&quot;Or: $5 once for 10,000 requests. No subscription.&quot;,&quot;url&quot;:&quot;https://buy.stripe.com/4gMbJ15NUaDy5qi6xzdMI04?client_reference_id=125648&quot;},&quot;_meta&quot;:{&quot;powered_by&quot;:&quot;ReqRes&quot;,&quot;docs_url&quot;:&quot;https://app.reqres.in/documentation&quot;,&quot;upgrade_url&quot;:&quot;https://app.reqres.in/upgrade&quot;,&quot;example_url&quot;:&quot;https://app.reqres.in/examples/notes-app&quot;,&quot;variant&quot;:&quot;v1_b&quot;,&quot;message&quot;:&quot;Too many requests. Back off, or use Projects for higher limits.&quot;,&quot;cta&quot;:{&quot;label&quot;:&quot;Get started&quot;,&quot;url&quot;:&quot;https://app.reqres.in/upgrade&quot;},&quot;context&quot;:&quot;rate_limited&quot;}}
 
 </div>   
 
@@ -352,13 +353,13 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   <div class="step-row">
     <div class="step-container" id="0.13">
-      <div class="step-ref passed">13</div>
+      <div class="step-ref failed">13</div>
       
-      <div class="step-cell passed">
+      <div class="step-cell failed">
         <span>Then</span>&nbsp;<span>status 200</span>
       </div>
     </div>
-    <div class="time-cell passed">0</div>
+    <div class="time-cell failed">0</div>
   </div>
 
    
@@ -367,7 +368,12 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-     
+  <div class="preformatted" data-parent="0.13">00:56:42.666 classpath:examples/users/login.feature:13
+Then status 200
+status code was: 429, expected: 200, response time in milliseconds: 632, url: https://reqres.in/api/login, response: 
+{&quot;error&quot;:&quot;rate_limit_exceeded&quot;,&quot;message&quot;:&quot;You&#39;ve hit the free-tier limit of 250 requests/day.&quot;,&quot;upgrade&quot;:{&quot;message&quot;:&quot;Lite ($5/mo): 10,000 requests/day with commercial use license. Building a backend? See Dev ($12/mo).&quot;,&quot;url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;endpoint=legacy_api&amp;highlight=lite&quot;,&quot;pricing_url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;highlight=lite&quot;},&quot;current_usage&quot;:{&quot;requests_today&quot;:250,&quot;daily_limit&quot;:250,&quot;resets_at&quot;:&quot;2026-06-30T00:00:00.000Z&quot;},&quot;limit&quot;:250,&quot;remaining&quot;:0,&quot;reset_at&quot;:1782777600,&quot;resets_in&quot;:&quot;6h 3m&quot;,&quot;reset_explanation&quot;:&quot;Limits reset daily at midnight UTC&quot;,&quot;upgrade_url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;endpoint=legacy_api&quot;,&quot;recommended_plan&quot;:&quot;dev&quot;,&quot;why_this_happened&quot;:&quot;Free tier includes 250 requests/day. Upgrade for higher limits, persistent collections, auth, and logs.&quot;,&quot;tier&quot;:&quot;free&quot;,&quot;pack_option&quot;:{&quot;label&quot;:&quot;Or: $5 once for 10,000 requests. No subscription.&quot;,&quot;url&quot;:&quot;https://buy.stripe.com/4gMbJ15NUaDy5qi6xzdMI04?client_reference_id=125648&quot;},&quot;_meta&quot;:{&quot;powered_by&quot;:&quot;ReqRes&quot;,&quot;docs_url&quot;:&quot;https://app.reqres.in/documentation&quot;,&quot;upgrade_url&quot;:&quot;https://app.reqres.in/upgrade&quot;,&quot;example_url&quot;:&quot;https://app.reqres.in/examples/notes-app&quot;,&quot;variant&quot;:&quot;v1_b&quot;,&quot;message&quot;:&quot;Too many requests. Back off, or use Projects for higher limits.&quot;,&quot;cta&quot;:{&quot;label&quot;:&quot;Get started&quot;,&quot;url&quot;:&quot;https://app.reqres.in/upgrade&quot;},&quot;context&quot;:&quot;rate_limited&quot;}}
+classpath:examples/users/login.feature:13
+</div>   
 
   
 
@@ -380,13 +386,13 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   <div class="step-row">
     <div class="step-container" id="0.14">
-      <div class="step-ref passed">14</div>
+      <div class="step-ref skipped">14</div>
       
-      <div class="step-cell passed">
+      <div class="step-cell skipped">
         <span>And</span>&nbsp;<span>match response.token == &#39;#string&#39;</span>
       </div>
     </div>
-    <div class="time-cell passed">0</div>
+    <div class="time-cell skipped">0</div>
   </div>
 
    
@@ -414,8 +420,8 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
                 <span></span>
               </div>
             </div>
-            <div class="scenario-time passed">
-              <span>ms:</span>&nbsp;<span>642</span>
+            <div class="scenario-time failed">
+              <span>ms:</span>&nbsp;<span>634</span>
             </div>
           </div>
           <div class="step-row">
@@ -447,7 +453,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-  <div class="preformatted" data-parent="0.4">13:41:08.281 karate.env system property was: null 
+  <div class="preformatted" data-parent="0.4">00:56:42.672 karate.env system property was: null 
 </div>   
 
   
@@ -467,7 +473,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>*</span>&nbsp;<span>configure connectTimeout = 5000</span>
       </div>
     </div>
-    <div class="time-cell passed">0</div>
+    <div class="time-cell passed">1</div>
   </div>
 
    
@@ -495,7 +501,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>*</span>&nbsp;<span>configure readTimeout = 5000</span>
       </div>
     </div>
-    <div class="time-cell passed">0</div>
+    <div class="time-cell passed">1</div>
   </div>
 
    
@@ -607,7 +613,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>When</span>&nbsp;<span>method post</span>
       </div>
     </div>
-    <div class="time-cell passed">641</div>
+    <div class="time-cell passed">632</div>
   </div>
 
    
@@ -616,7 +622,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-  <div class="preformatted" data-parent="0.19">13:41:08.282 request:
+  <div class="preformatted" data-parent="0.19">00:56:42.676 request:
 1 &gt; POST https://reqres.in/api/login
 1 &gt; x-api-key: free_user_3FWHvMxRENIZuT0PHrOQvni8H6S
 1 &gt; Content-Type: application/json; charset=UTF-8
@@ -627,22 +633,22 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 1 &gt; Accept-Encoding: gzip,deflate
 {&quot;email&quot;:&quot;eve.holt@reqres.in&quot;}
 
-13:41:08.923 response time in milliseconds: 639
-1 &lt; 400
-1 &lt; Date: Tue, 23 Jun 2026 06:41:09 GMT
+00:56:43.307 response time in milliseconds: 630
+1 &lt; 429
+1 &lt; Date: Mon, 29 Jun 2026 17:56:43 GMT
 1 &lt; Content-Type: application/json; charset=utf-8
-1 &lt; Content-Length: 28
+1 &lt; Content-Length: 1388
 1 &lt; Connection: keep-alive
 1 &lt; Access-Control-Allow-Origin: *
 1 &lt; Cache-Control: no-store
 1 &lt; Cross-Origin-Opener-Policy: same-origin
 1 &lt; Cross-Origin-Resource-Policy: same-origin
-1 &lt; Etag: W/&quot;1c-NmpazMScs9tOqR7eDEesn+pqC9Q&quot;
+1 &lt; Etag: W/&quot;56c-TNqBuGfAE2TizJJI2rSdP5Id5zM&quot;
 1 &lt; Nel: {&quot;report_to&quot;:&quot;heroku-nel&quot;,&quot;response_headers&quot;:[&quot;Via&quot;],&quot;max_age&quot;:3600,&quot;success_fraction&quot;:0.01,&quot;failure_fraction&quot;:0.1}
 1 &lt; Origin-Agent-Cluster: ?1
 1 &lt; Referrer-Policy: strict-origin-when-cross-origin
-1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=s95TkD0FVSIodbWqbkagZRWjaL4Lx5Wzgb44%2BEzvNug%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1782196869&quot;}],&quot;max_age&quot;:3600}
-1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=s95TkD0FVSIodbWqbkagZRWjaL4Lx5Wzgb44%2BEzvNug%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1782196869&quot;
+1 &lt; Report-To: {&quot;group&quot;:&quot;heroku-nel&quot;,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://nel.heroku.com/reports?s=KYQTdYUfU0sd1f52etOefQn9UEM821NgtxsVHzLOPxI%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1782755803&quot;}],&quot;max_age&quot;:3600}
+1 &lt; Reporting-Endpoints: heroku-nel=&quot;https://nel.heroku.com/reports?s=KYQTdYUfU0sd1f52etOefQn9UEM821NgtxsVHzLOPxI%3D&amp;sid=c4c9725f-1ab0-44d8-820f-430df2718e11&amp;ts=1782755803&quot;
 1 &lt; Server: cloudflare
 1 &lt; Strict-Transport-Security: max-age=31536000; includeSubDomains
 1 &lt; Via: 1.1 heroku-router
@@ -653,22 +659,23 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 1 &lt; X-Permitted-Cross-Domain-Policies: none
 1 &lt; X-Powered-By: ReqRes.in - Deploy backends in 30 seconds
 1 &lt; X-Ratelimit-Limit: 250
-1 &lt; X-Ratelimit-Remaining: 156
-1 &lt; X-Ratelimit-Reset: 1782259200
+1 &lt; X-Ratelimit-Remaining: 0
+1 &lt; X-Ratelimit-Reset: 1782777600
 1 &lt; X-Reqres-Docs: https://reqres.in
 1 &lt; X-Reqres-Message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
 1 &lt; X-Reqres-Templates: https://app.reqres.in/templates
-1 &lt; X-Reqres-Tip: Generate a complete backend from a description - app.reqres.in/dashboard
+1 &lt; X-Reqres-Tip: Create your own backend with persistent data - app.reqres.in/dashboard
 1 &lt; X-Reqres-Trial: true
-1 &lt; X-Reqres-Trial-Days-Remaining: 14
+1 &lt; X-Reqres-Trial-Days-Remaining: 8
 1 &lt; X-Reqres-Trial-Expires: 2026-07-07T03:08:54.721Z
 1 &lt; X-Reqres-Upgrade: https://app.reqres.in/upgrade
-1 &lt; X-Request-Id: ca239f5a-f9ed-4908-9bcc-5ff26cc4d067
+1 &lt; X-Request-Id: 014f28a9-26ee-3593-688e-09fdeaa73cc0
 1 &lt; X-Robots-Tag: noindex, nofollow
+1 &lt; X-Upgrade-Url: https://app.reqres.in/upgrade?source=rate_limit&amp;highlight=lite
 1 &lt; X-Xss-Protection: 0
 1 &lt; cf-cache-status: DYNAMIC
-1 &lt; CF-RAY: a101815cd97090d1-HKG
-{&quot;error&quot;:&quot;Missing password&quot;}
+1 &lt; CF-RAY: a136cf38fa12b472-HKG
+{&quot;error&quot;:&quot;rate_limit_exceeded&quot;,&quot;message&quot;:&quot;You&#39;ve hit the free-tier limit of 250 requests/day.&quot;,&quot;upgrade&quot;:{&quot;message&quot;:&quot;Lite ($5/mo): 10,000 requests/day with commercial use license. Building a backend? See Dev ($12/mo).&quot;,&quot;url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;endpoint=legacy_api&amp;highlight=lite&quot;,&quot;pricing_url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;highlight=lite&quot;},&quot;current_usage&quot;:{&quot;requests_today&quot;:250,&quot;daily_limit&quot;:250,&quot;resets_at&quot;:&quot;2026-06-30T00:00:00.000Z&quot;},&quot;limit&quot;:250,&quot;remaining&quot;:0,&quot;reset_at&quot;:1782777600,&quot;resets_in&quot;:&quot;6h 3m&quot;,&quot;reset_explanation&quot;:&quot;Limits reset daily at midnight UTC&quot;,&quot;upgrade_url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;endpoint=legacy_api&quot;,&quot;recommended_plan&quot;:&quot;dev&quot;,&quot;why_this_happened&quot;:&quot;Free tier includes 250 requests/day. Upgrade for higher limits, persistent collections, auth, and logs.&quot;,&quot;tier&quot;:&quot;free&quot;,&quot;pack_option&quot;:{&quot;label&quot;:&quot;Or: $5 once for 10,000 requests. No subscription.&quot;,&quot;url&quot;:&quot;https://buy.stripe.com/4gMbJ15NUaDy5qi6xzdMI04?client_reference_id=125648&quot;},&quot;_meta&quot;:{&quot;powered_by&quot;:&quot;ReqRes&quot;,&quot;docs_url&quot;:&quot;https://app.reqres.in/documentation&quot;,&quot;upgrade_url&quot;:&quot;https://app.reqres.in/upgrade&quot;,&quot;example_url&quot;:&quot;https://app.reqres.in/examples/notes-app&quot;,&quot;variant&quot;:&quot;v1_b&quot;,&quot;message&quot;:&quot;Too many requests. Back off, or use Projects for higher limits.&quot;,&quot;cta&quot;:{&quot;label&quot;:&quot;Get started&quot;,&quot;url&quot;:&quot;https://app.reqres.in/upgrade&quot;},&quot;context&quot;:&quot;rate_limited&quot;}}
 
 </div>   
 
@@ -683,13 +690,13 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   <div class="step-row">
     <div class="step-container" id="0.20">
-      <div class="step-ref passed">20</div>
+      <div class="step-ref failed">20</div>
       
-      <div class="step-cell passed">
+      <div class="step-cell failed">
         <span>Then</span>&nbsp;<span>status 400</span>
       </div>
     </div>
-    <div class="time-cell passed">0</div>
+    <div class="time-cell failed">0</div>
   </div>
 
    
@@ -698,7 +705,12 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-     
+  <div class="preformatted" data-parent="0.20">00:56:43.308 classpath:examples/users/login.feature:20
+Then status 400
+status code was: 429, expected: 400, response time in milliseconds: 630, url: https://reqres.in/api/login, response: 
+{&quot;error&quot;:&quot;rate_limit_exceeded&quot;,&quot;message&quot;:&quot;You&#39;ve hit the free-tier limit of 250 requests/day.&quot;,&quot;upgrade&quot;:{&quot;message&quot;:&quot;Lite ($5/mo): 10,000 requests/day with commercial use license. Building a backend? See Dev ($12/mo).&quot;,&quot;url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;endpoint=legacy_api&amp;highlight=lite&quot;,&quot;pricing_url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;highlight=lite&quot;},&quot;current_usage&quot;:{&quot;requests_today&quot;:250,&quot;daily_limit&quot;:250,&quot;resets_at&quot;:&quot;2026-06-30T00:00:00.000Z&quot;},&quot;limit&quot;:250,&quot;remaining&quot;:0,&quot;reset_at&quot;:1782777600,&quot;resets_in&quot;:&quot;6h 3m&quot;,&quot;reset_explanation&quot;:&quot;Limits reset daily at midnight UTC&quot;,&quot;upgrade_url&quot;:&quot;https://app.reqres.in/upgrade?source=rate_limit&amp;endpoint=legacy_api&quot;,&quot;recommended_plan&quot;:&quot;dev&quot;,&quot;why_this_happened&quot;:&quot;Free tier includes 250 requests/day. Upgrade for higher limits, persistent collections, auth, and logs.&quot;,&quot;tier&quot;:&quot;free&quot;,&quot;pack_option&quot;:{&quot;label&quot;:&quot;Or: $5 once for 10,000 requests. No subscription.&quot;,&quot;url&quot;:&quot;https://buy.stripe.com/4gMbJ15NUaDy5qi6xzdMI04?client_reference_id=125648&quot;},&quot;_meta&quot;:{&quot;powered_by&quot;:&quot;ReqRes&quot;,&quot;docs_url&quot;:&quot;https://app.reqres.in/documentation&quot;,&quot;upgrade_url&quot;:&quot;https://app.reqres.in/upgrade&quot;,&quot;example_url&quot;:&quot;https://app.reqres.in/examples/notes-app&quot;,&quot;variant&quot;:&quot;v1_b&quot;,&quot;message&quot;:&quot;Too many requests. Back off, or use Projects for higher limits.&quot;,&quot;cta&quot;:{&quot;label&quot;:&quot;Get started&quot;,&quot;url&quot;:&quot;https://app.reqres.in/upgrade&quot;},&quot;context&quot;:&quot;rate_limited&quot;}}
+classpath:examples/users/login.feature:20
+</div>   
 
   
 
@@ -711,13 +723,13 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   <div class="step-row">
     <div class="step-container" id="0.21">
-      <div class="step-ref passed">21</div>
+      <div class="step-ref skipped">21</div>
       
-      <div class="step-cell passed">
+      <div class="step-cell skipped">
         <span>And</span>&nbsp;<span>match response.error == &#39;Missing password&#39;</span>
       </div>
     </div>
-    <div class="time-cell passed">1</div>
+    <div class="time-cell skipped">0</div>
   </div>
 
    

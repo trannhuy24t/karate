@@ -1,4 +1,4 @@
-package test.java.examples;
+package examples;
 
 import com.intuit.karate.junit5.Karate;
 
